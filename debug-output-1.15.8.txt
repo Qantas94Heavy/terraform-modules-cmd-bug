@@ -1,0 +1,89 @@
+2026-07-13T19:43:23.550+0000 [INFO]  Terraform version: 1.15.8
+2026-07-13T19:43:23.551+0000 [DEBUG] using github.com/hashicorp/go-tfe v1.105.0
+2026-07-13T19:43:23.551+0000 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-07-13T19:43:23.551+0000 [DEBUG] using github.com/hashicorp/terraform-svchost v0.2.1
+2026-07-13T19:43:23.551+0000 [DEBUG] using github.com/zclconf/go-cty v1.18.0
+2026-07-13T19:43:23.551+0000 [INFO]  Go runtime version: go1.25.10
+2026-07-13T19:43:23.551+0000 [INFO]  CLI args: []string{"terraform", "modules", "-json"}
+2026-07-13T19:43:23.551+0000 [TRACE] Stdout is a terminal of width 108
+2026-07-13T19:43:23.551+0000 [TRACE] Stderr is a terminal of width 108
+2026-07-13T19:43:23.551+0000 [TRACE] Stdin is a terminal
+2026-07-13T19:43:23.551+0000 [DEBUG] Attempting to open CLI config file: /Users/me/.terraformrc
+2026-07-13T19:43:23.551+0000 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-07-13T19:43:23.551+0000 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-07-13T19:43:23.551+0000 [DEBUG] ignoring non-existing provider search directory /Users/me/.terraform.d/plugins
+2026-07-13T19:43:23.551+0000 [DEBUG] ignoring non-existing provider search directory /Users/me/Library/Application Support/io.terraform/plugins
+2026-07-13T19:43:23.551+0000 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-07-13T19:43:23.552+0000 [INFO]  CLI command args: []string{"modules", "-json"}
+2026-07-13T19:43:23.559+0000 [TRACE] terraform.NewContext: starting
+2026-07-13T19:43:23.559+0000 [TRACE] terraform.NewContext: complete
+2026-07-13T19:43:23.559+0000 [TRACE] building graph for terraform dependencies
+2026-07-13T19:43:23.559+0000 [TRACE] Executing graph transform *terraform.RootVariableTransformer
+2026-07-13T19:43:23.559+0000 [TRACE] Executing graph transform *terraform.ModuleTransformer
+2026-07-13T19:43:23.560+0000 [TRACE] ModuleTransformer: Added module.my_app as *terraform.nodeInstallModule
+2026-07-13T19:43:23.560+0000 [TRACE] Executing graph transform *terraform.LocalTransformer
+2026-07-13T19:43:23.560+0000 [TRACE] Executing graph transform *terraform.ReferenceTransformer
+2026-07-13T19:43:23.562+0000 [DEBUG] ReferenceTransformer: "module.my_app" references: []
+2026-07-13T19:43:23.562+0000 [TRACE] Executing graph transform *terraform.TransformFilter
+2026-07-13T19:43:23.562+0000 [TRACE] Executing graph transform *terraform.variableValidationTransformer
+2026-07-13T19:43:23.562+0000 [TRACE] variableValidationTransformer: adding validation nodes for any existing variable evaluation nodes
+2026-07-13T19:43:23.562+0000 [TRACE] Executing graph transform *terraform.RootTransformer
+2026-07-13T19:43:23.562+0000 [TRACE] Executing graph transform *terraform.TransitiveReductionTransformer
+2026-07-13T19:43:23.562+0000 [TRACE] Completed graph transform:
+module.my_app - *terraform.nodeInstallModule
+root - terraform.graphNodeRoot
+  module.my_app - *terraform.nodeInstallModule
+  ------
+2026-07-13T19:43:23.562+0000 [DEBUG] Starting graph walk: walkInit
+2026-07-13T19:43:23.569+0000 [TRACE] vertex "module.my_app": starting visit (*terraform.nodeInstallModule)
+2026-07-13T19:43:23.569+0000 [TRACE] vertex "module.my_app": belongs to
+2026-07-13T19:43:23.572+0000 [TRACE] vertex "module.my_app": expanding dynamic subgraph
+2026-07-13T19:43:23.572+0000 [TRACE] building graph for terraform dependencies
+2026-07-13T19:43:23.572+0000 [TRACE] Executing graph transform *terraform.ModuleVariableTransformer
+2026-07-13T19:43:23.572+0000 [TRACE] Executing graph transform *terraform.ModuleTransformer
+2026-07-13T19:43:23.572+0000 [TRACE] ModuleTransformer: Added module.my_app.module.something_random as *terraform.nodeInstallModule
+2026-07-13T19:43:23.572+0000 [TRACE] Executing graph transform *terraform.LocalTransformer
+2026-07-13T19:43:23.572+0000 [TRACE] Executing graph transform *terraform.ReferenceTransformer
+2026-07-13T19:43:23.572+0000 [DEBUG] ReferenceTransformer: "module.my_app.module.something_random" references: []
+2026-07-13T19:43:23.572+0000 [TRACE] Executing graph transform *terraform.TransformFilter
+2026-07-13T19:43:23.572+0000 [TRACE] Executing graph transform *terraform.variableValidationTransformer
+2026-07-13T19:43:23.572+0000 [TRACE] variableValidationTransformer: adding validation nodes for any existing variable evaluation nodes
+2026-07-13T19:43:23.572+0000 [TRACE] Executing graph transform *terraform.RootTransformer
+2026-07-13T19:43:23.572+0000 [TRACE] Executing graph transform *terraform.TransitiveReductionTransformer
+2026-07-13T19:43:23.572+0000 [TRACE] Completed graph transform:
+module.my_app.module.something_random - *terraform.nodeInstallModule
+root - terraform.graphNodeRoot
+  module.my_app.module.something_random - *terraform.nodeInstallModule
+  ------
+2026-07-13T19:43:23.572+0000 [TRACE] vertex "module.my_app": entering dynamic subgraph
+2026-07-13T19:43:23.572+0000 [TRACE] vertex "module.my_app.module.something_random": starting visit (*terraform.nodeInstallModule)
+2026-07-13T19:43:23.572+0000 [TRACE] vertex "module.my_app.module.something_random": belongs to module.my_app
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "module.my_app.module.something_random": expanding dynamic subgraph
+2026-07-13T19:43:23.574+0000 [TRACE] building graph for terraform dependencies
+2026-07-13T19:43:23.574+0000 [TRACE] Executing graph transform *terraform.ModuleVariableTransformer
+2026-07-13T19:43:23.574+0000 [TRACE] Executing graph transform *terraform.ModuleTransformer
+2026-07-13T19:43:23.574+0000 [TRACE] Executing graph transform *terraform.LocalTransformer
+2026-07-13T19:43:23.574+0000 [TRACE] Executing graph transform *terraform.ReferenceTransformer
+2026-07-13T19:43:23.574+0000 [TRACE] Executing graph transform *terraform.TransformFilter
+2026-07-13T19:43:23.574+0000 [TRACE] Executing graph transform *terraform.variableValidationTransformer
+2026-07-13T19:43:23.574+0000 [TRACE] variableValidationTransformer: adding validation nodes for any existing variable evaluation nodes
+2026-07-13T19:43:23.574+0000 [TRACE] Executing graph transform *terraform.RootTransformer
+2026-07-13T19:43:23.574+0000 [TRACE] Executing graph transform *terraform.TransitiveReductionTransformer
+2026-07-13T19:43:23.574+0000 [TRACE] Completed graph transform:
+root - terraform.graphNodeRoot
+  ------
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "module.my_app.module.something_random": entering dynamic subgraph
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "root": starting visit (terraform.graphNodeRoot)
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "root": does not belong to any module instance
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "root": visit complete
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "module.my_app.module.something_random": dynamic subgraph completed successfully
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "module.my_app.module.something_random": visit complete
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "root": starting visit (terraform.graphNodeRoot)
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "root": does not belong to any module instance
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "root": visit complete
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "module.my_app": dynamic subgraph completed successfully
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "module.my_app": visit complete
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "root": starting visit (terraform.graphNodeRoot)
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "root": does not belong to any module instance
+2026-07-13T19:43:23.574+0000 [TRACE] vertex "root": visit complete
+{"format_version":"1.0","modules":[{"key":"my_app","source":"./modules/foo","version":""},{"key":"something_random","source":"../bar","version":""}]}

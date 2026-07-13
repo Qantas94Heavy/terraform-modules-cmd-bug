@@ -1,0 +1,18 @@
+2026-07-13T19:47:24.536+0000 [INFO]  Terraform version: 1.11.0
+2026-07-13T19:47:24.536+0000 [DEBUG] using github.com/hashicorp/go-tfe v1.70.0
+2026-07-13T19:47:24.536+0000 [DEBUG] using github.com/hashicorp/hcl/v2 v2.23.0
+2026-07-13T19:47:24.537+0000 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-07-13T19:47:24.537+0000 [DEBUG] using github.com/zclconf/go-cty v1.16.0
+2026-07-13T19:47:24.537+0000 [INFO]  Go runtime version: go1.23.3
+2026-07-13T19:47:24.537+0000 [INFO]  CLI args: []string{"terraform", "modules", "-json"}
+2026-07-13T19:47:24.537+0000 [TRACE] Stdout is not a terminal
+2026-07-13T19:47:24.537+0000 [TRACE] Stderr is not a terminal
+2026-07-13T19:47:24.537+0000 [TRACE] Stdin is a terminal
+2026-07-13T19:47:24.537+0000 [DEBUG] Attempting to open CLI config file: /Users/me/.terraformrc
+2026-07-13T19:47:24.537+0000 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-07-13T19:47:24.537+0000 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-07-13T19:47:24.537+0000 [DEBUG] ignoring non-existing provider search directory /Users/me/.terraform.d/plugins
+2026-07-13T19:47:24.537+0000 [DEBUG] ignoring non-existing provider search directory /Users/me/Library/Application Support/io.terraform/plugins
+2026-07-13T19:47:24.537+0000 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-07-13T19:47:24.537+0000 [INFO]  CLI command args: []string{"modules", "-json"}
+{"format_version":"1.0","modules":[{"key":"my_app","source":"./modules/foo","version":""},{"key":"something_random","source":"../bar","version":""}]}
